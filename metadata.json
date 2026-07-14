@@ -1,0 +1,6 @@
+{
+  "name": "Wazungu App",
+  "description": "Programu ya kujifunzia na kufundishia Kiswahili kwa wageni na walimu wa Tanzania. Ungana na wanafunzi wa kimataifa, ratibu masomo, na ongea nao kupitia chati.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
